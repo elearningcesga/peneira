@@ -13,11 +13,12 @@ Visualizar en mapa e descargar os datos recollidos no proxecto
 Xestionar e dar acceso a participantes nun proxecto
 Para crear unha conta de administrador/creador de proxecto na app, precisas poñerte en contacto con nos aquí e indicarnos o teus datos (nome / e-mail / institución na que traballa / proxecto ou uso que se lle vai dar á app)
 
-## Access to the app
+## Acceso á aplicación
 
 O acceso á app Peneira está pechado nestes momentos. Se estás interesado/a en conseguir unha conta, ponte en contacto con nós en: e-learning@cesga.es
 
 - [Peneira App](https://peneira.cesga.es)
+- [Manual de uso de peneira](https://peneira.cesga.es/manual)
 
 ## Run Locally
 
