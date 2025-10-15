@@ -26,6 +26,8 @@ O acceso á app Peneira está pechado nestes momentos. Se estás interesado/a en
 
 ## Authors
 
+A aplicación **Peneira** foi desenvolvida no [CESGA - Centro de Supercomputación de Galicia](https://www.cesga.es), co obxectivo de fomentar a ciencia cidadá e o uso de tecnoloxías abertas para a recollida e análise de datos no territorio galego.
+
 - [@abrahammg](https://github.com/abrahammg)
 
 
